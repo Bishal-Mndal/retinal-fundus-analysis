@@ -1,0 +1,17 @@
+{
+    "architecture": "ResNet34UNet",
+    "classes": [
+        "Microaneurysms",
+        "Haemorrhages",
+        "Hard Exudates",
+        "Soft Exudates"
+    ],
+    "input_size": 512,
+    "normalization": "ImageNet",
+    "thresholds": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+    ]
+}

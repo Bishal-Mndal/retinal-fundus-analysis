@@ -1,0 +1,17 @@
+# Private files
+.env
+.env.*
+*.log
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Training data and large intermediate files
+datasets/
+results/
+checkpoints/
+*.pt
+*.pth
