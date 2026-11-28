@@ -217,3 +217,44 @@ The predictions are experimental and are not medically
 validated. They should not be used to make medical
 decisions.
 
+## 14. References & Acknowledgements
+
+This project uses publicly available retinal imaging datasets and open-source tools. We acknowledge the original dataset creators and developers whose work supported this project.
+
+### 1. Datasets
+
+- **IDRiD (Indian Diabetic Retinopathy Image Dataset)**  
+  Used for diabetic retinopathy lesion segmentation, including microaneurysms, haemorrhages, hard exudates and soft exudates.  
+  Dataset: https://idrid.grand-challenge.org/Data/  
+  Reference: Porwal et al. (2018), *Indian Diabetic Retinopathy Image Dataset (IDRiD): A Database for Diabetic Retinopathy Screening Research*.  
+  https://doi.org/10.3390/data3030025
+
+- **DRIVE (Digital Retinal Images for Vessel Extraction)**  
+  Used for retinal blood-vessel segmentation.  
+  Dataset: https://drive.grand-challenge.org/  
+  Reference: Staal et al. (2004), *Ridge-Based Vessel Segmentation in Color Images of the Retina*.  
+  https://doi.org/10.1109/TMI.2004.825627
+
+### 2. Reference Implementation
+
+- **Retinal DR Detection – AYMENsl25**  
+  https://github.com/AYMENsl25/Retinal-dr-detection  
+  This repository was used as a reference during project development. Original authors and licensing terms are acknowledged.
+
+### 3. Technologies and Libraries
+
+- Python – https://www.python.org/
+- PyTorch – https://pytorch.org/
+- OpenCV – https://opencv.org/
+- NumPy – https://numpy.org/
+- Matplotlib – https://matplotlib.org/
+- scikit-image – https://scikit-image.org/
+- scikit-learn – https://scikit-learn.org/
+- Streamlit – https://streamlit.io/
+- Google Colab – https://colab.research.google.com/
+
+### 4. Acknowledgement
+
+We sincerely acknowledge the researchers and institutions responsible for making retinal imaging datasets and research resources publicly available. Their contributions support academic research and experimentation in medical image analysis.
+
+This project is developed for academic and educational purposes and is not intended to replace professional medical diagnosis.
